@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovative Electrical Learning Toolkit</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background: #f5f7fa;
+      color: #222;
+    }
+    header {
+      background: #0f4c81;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin-top: .5rem; }nav {
+  background: #08375f;
+  padding: .5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: .9rem;
+}
+nav a:hover { text-decoration: underline; }
+
+section {
+  padding: 2rem 1rem;
+  max-width: 1100px;
+  margin: auto;
+  background: #fff;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+h2 { color: #0f4c81; margin-top: 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: .75rem;
+  text-align: left;
+}
+th { background: #e9f1f8; }
+
+ul { margin-left: 1.2rem; }
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #0f4c81;
+  color: #fff;
+  margin-top: 2rem;
+  font-size: .85rem;
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Innovative Electrical Learning Toolkit</h1>
+  <p>Smarthome, Affordable, and Practical Learning for EIM Students</p>
+  <p><strong>By Group 5:</strong> Avila, Jhonnel Renegado • Damasco, Emmanuel Tiozon</p>
+  <p>General Santos City National Secondary School of Arts and Trade</p>
+</header><nav>
+  <a href="#intro">Introduction</a>
+  <a href="#switches">Switches & Outlets</a>
+  <a href="#tools">Electrical Tools</a>
+  <a href="#troubleshooting">Troubleshooting</a>
+  <a href="#installation">Installation</a>
+  <a href="#buying">Buying Tips</a>
+</nav><section id="intro">
+  <h2>Introduction</h2>
+  <p>
+    This module introduces innovative ways to understand and apply electrical installation and
+    maintenance concepts using affordable, real‑world tools and components. It helps EIM students
+    gain hands‑on experience in working with switches, outlets, and essential electrical tools
+    through a low‑cost yet effective learning toolkit.
+  </p>
+</section><section id="switches">
+  <h2>Innovations in Switches and Outlets</h2>
+  <table>
+    <tr><th>Component</th><th>Description</th></tr>
+    <tr><td>Single Pole Switch</td><td>Controls one fixture from a single location. Ideal for simple lighting systems.</td></tr>
+    <tr><td>Three‑Way Switch</td><td>Controls one light from two locations, perfect for hallways.</td></tr>
+    <tr><td>Four‑Way Switch</td><td>Used with two three‑way switches to control a light from three or more locations.</td></tr>
+    <tr><td>Convenience Outlet (C.O.)</td><td>Provides electrical power for appliances and devices.</td></tr>
+    <tr><td>Special Purpose Outlet (SPO)</td><td>Designed for high‑powered appliances like air conditioners or washing machines.</td></tr>
+  </table>
+</section><section id="tools">
+  <h2>Essential Electrical Tools and Their Uses</h2>
+  <table>
+    <tr><th>Tool</th><th>Use</th></tr>
+    <tr><td>Pliers</td><td>Gripping, bending, and cutting wires.</td></tr>
+    <tr><td>Phillip Screwdriver</td><td>Tightening and loosening crosshead screws.</td></tr>
+    <tr><td>Wire Stripper</td><td>Removes insulation from electrical wires safely.</td></tr>
+    <tr><td>Analog Multimeter</td><td>Measures voltage, current, and resistance.</td></tr>
+    <tr><td>Electrical Tape</td><td>Insulates and protects electrical connections.</td></tr>
+  </table>
+</section><section id="troubleshooting">
+  <h2>Troubleshooting a Circuit</h2>
+  <table>
+    <tr><th>Problem</th><th>Cause</th><th>Solution</th></tr>
+    <tr><td>Light not turning on</td><td>Loose or wrong wiring</td><td>Check with multimeter and rewire correctly</td></tr>
+    <tr><td>Outlet not working</td><td>Breaker tripped or internal damage</td><td>Reset breaker or replace outlet</td></tr>
+    <tr><td>Switch sparks</td><td>Overload or poor contact</td><td>Replace switch and reduce load</td></tr>
+    <tr><td>Weak outlet power</td><td>Loose neutral wire</td><td>Tighten connections and test again</td></tr>
+  </table>
+</section><section id="installation">
+  <h2>Simple and Safe Installation Procedure</h2>
+  <ol>
+    <li>Turn off the main power supply.</li>
+    <li>Gather necessary tools and materials.</li>
+    <li>Inspect wires for damage.</li>
+    <li>Strip about ½ inch of insulation.</li>
+    <li>Connect wires to correct terminals.</li>
+    <li>Wrap terminal screws with electrical tape.</li>
+    <li>Mount switches/outlets securely.</li>
+    <li>Restore power and test using a multimeter.</li>
+    <li>Label circuits for easy identification.</li>
+  </ol>
+</section><section id="buying">
+  <h2>How to Buy Cheap but Quality Materials</h2>
+  <ul>
+    <li>Buy from trusted online stores (Shopee, Lazada) and check reviews.</li>
+    <li>Compare prices and choose verified sellers.</li>
+    <li>Purchase in bulk for discounts.</li>
+    <li>Check for PS/ICC safety markings.</li>
+  </ul>  <h3>Local Brands in the Philippines</h3>
+  <ul>
+    <li>Omni Electrical & Lighting</li>
+    <li>Schneider Electric Philippines</li>
+    <li>Hardware brands with PNS compliance</li>
+  </ul>
+</section><footer>
+  <p>Innovative Electrical Learning Toolkit © 2026 | For Educational Use</p>
+</footer></body>
+</html>
